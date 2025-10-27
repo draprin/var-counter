@@ -41,10 +41,8 @@ export function activate(context: vscode.ExtensionContext) {
         const document = editor.document;
         const fileName = document.fileName.toLowerCase();
         if (!fileName.endsWith('.cpp') && 
-            !fileName.endsWith('.h') && 
-            !fileName.endsWith('.hpp') &&
             !fileName.endsWith('.c')) {
-            vscode.window.showWarningMessage('Откройте файл C++ (.cpp, .h, .hpp, .c)');
+            vscode.window.showWarningMessage('Откройте файл C++ (.cpp или .c)');
             return;
         }
 
