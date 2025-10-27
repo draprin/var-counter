@@ -1,0 +1,56 @@
+{
+    "name": "variable-counter",
+    "displayName": "Variable Counter",
+    "description": "Counts variables in files",
+    "version": "1.0.0",
+    "publisher": "Draprin",
+    "engines": {
+        "vscode": "^1.80.0"
+    },
+    "categories": [
+        "Other"
+    ],
+    "keywords": [
+        "c++",
+        "variables",
+        "counter"
+    ],
+    "activationEvents": [],
+    "main": "./out/extension.js",
+    "contributes": {
+        "commands": [
+            {
+                "command": "variable-counter.countVariables",
+                "title": "Посчитать переменные",
+                "category": "Variable Counter"
+            }
+        ],
+        "menus": {
+            "command-palette": [
+                {
+                    "command": "variable-counter.countVariables"
+                }
+            ]
+        }
+    },
+    "scripts": {
+        "vscode:prepublish": "npm run compile",
+        "compile": "tsc -p ./",
+        "watch": "tsc -watch -p ./",
+        "package": "vsce package"
+    },
+    "devDependencies": {
+        "@types/vscode": "^1.80.0",
+        "@types/node": "16.x",
+        "typescript": "^4.9.4"
+    },
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/draprin/variable-counter"
+    },
+    "bugs": {
+        "url": "https://github.com/draprin/variable-counter/issues"
+    },
+    "homepage": "https://github.com/draprin/variable-counter#readme",
+    "license": "MIT"
+}
